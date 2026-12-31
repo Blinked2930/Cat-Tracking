@@ -35,3 +35,12 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 # Cat-Tracking
+
+## Tests
+
+```bash
+npm install
+npm test
+```
+
+They run against an in-memory copy of the backend, never the real one.
